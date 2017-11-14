@@ -1,0 +1,1 @@
+The purpose of this project is to create an utility to help mantaining of the file structure containing articles and e-books as files.
