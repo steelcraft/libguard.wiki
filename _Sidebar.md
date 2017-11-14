@@ -5,3 +5,5 @@ Navigation links:
 [[The Project Purpose]]
 
 [[Program Features]]
+
+[[User Stories]]
