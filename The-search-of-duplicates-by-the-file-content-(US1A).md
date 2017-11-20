@@ -6,13 +6,13 @@ The Program tries to find the duplicates of the files in the given directory and
 2. The program outputs the duplicates list to the system standard output stream. The output format should be the next:
 
 ```
-Duplicate files:`
+Duplicate files:
 
-By MD5 signature:`
+By MD5 signature:
 
-0x00112233445566778899AABBCCDDEEFF:`
-    C:\Path1A\File1.xxx`
-    D:\Path2A\File2.xxx`
+0x00112233445566778899AABBCCDDEEFF:
+    C:\Path1A\File1.xxx
+    D:\Path2A\File2.xxx
     ...`
 
 0xFFEEDDCCBBAA99887766554433221100:
