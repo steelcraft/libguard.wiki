@@ -1,5 +1,7 @@
 Context: there is a `<directory>` containing files with several nesting levels. I want to get a list of duplicating files inside this directory.
 
+* [[The search of duplicates by the file content (US1A)]]
+
 1. I type `libguard -d <directory>`
     1. If the `<directory>` is my current directory I can omit its specification and type only `libguard -d`
 
